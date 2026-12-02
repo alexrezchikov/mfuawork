@@ -1,10 +1,11 @@
 <div align="center">
 
-![flowers](Other/flowers.gif)
 # **Hi!**
 
 **Стеки**: Shell, Powershell, Python, C.\
 Являюсь начинающим программистом.
+
+![flowers](Other/flowers.gif)
 
 ### **Navigation**
 
