@@ -7,32 +7,32 @@
 
 ![flowers](Other/flowers.gif)
 
-### **Navigation**
+#
+### **Theory**
+[Git](2_DB_OS/Theory/Git.md)\
+[Shell](2_DB_OS/Theory/Shell.md)\
+[Bash](2_DB_OS/Theory/Bash.md)\
+[Docker](2_DB_OS/Theory/docker.md)\
+[Edit text](2_DB_OS/Theory/Text.md)\
+[Mermaid](2_DB_OS/Theory/Mermaid.md)\
+[Markdown](2_DB_OS/Theory/Markdown.md)
 
-[Основы редактирования текста](2_DB&OS/Theory/Text.md)\
-[Markdown](2_DB&OS/Theory/Markdown.md)\
-[Mermaid](2_DB&OS/Theory/Mermaid.md)\
-[Shell](2_DB&OS/Theory/Shell.md)\
-[Git](2_DB&OS/Theory/Git.md)\
-[Bash](2_DB&OS/Theory/Bash.md)\
-[Docker](2_DB&OS/Theory/docker.md)
 
 ### **Задания**
-
-[Задание 15](3_Hardware_Architecture/task15.md)\
-[Diagram](3_Hardware_Architecture/Diagram/export.md)
+[Diagram](3_Hardware_Architecture/Diagram/export.md)\
+[Task_15](3_Hardware_Architecture/Number_15/task15.md)
 
 ### **Teachers**
-
 [Rurewa](https://gitflic.ru/project/rurewa/mfua)\
 [Mathros](https://gitflic.ru/project/mathros/mfua)
 
 ### **Labs**
-
-[Task mermaid](2_DB&OS/Theory/Task_mermaid.md)\
-[BashScript](2_DB&OS/BashScripts/BashScript.md)\
+[Docker](2_DB_OS/Docker/README.md)\
 [Cosiness](https://github.com/alexrezchikov/Cosiness)\
-[Docker](/2_DB%26OS/Docker/README.md)\
-[AI_site](https://github.com/alexrezchikov/AI_site) / [src](https://github.com/alexrezchikov/AI_site/blob/main/index.html)
+[BashScript](2_DB_OS/BashScripts/BashScript.md)\
+[AI_site](https://github.com/alexrezchikov/AI_site) / [src](https://github.com/alexrezchikov/AI_site/blob/main/index.html)\
+[Task_mermaid](2_DB_OS/Theory/Task_mermaid.md)
+
+#
 
 </div>
