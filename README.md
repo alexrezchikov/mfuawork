@@ -1,3 +1,4 @@
+![flowers](flowers.gif)
 # Hi!
 
 Стеки: Shell, Powershell, Python, C.
