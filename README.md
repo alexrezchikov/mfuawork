@@ -1,4 +1,4 @@
-![flowers](flowers.gif)
+![flowers](Other/flowers.gif)
 # Hi!
 
 Стеки: Shell, Powershell, Python, C.
