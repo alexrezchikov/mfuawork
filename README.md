@@ -19,8 +19,8 @@
 
 
 ### **Задания**
-[Diagram](/3_Hardware_Architecture/Diagram/export.md)\
-[Task_15](/3_Hardware_Architecture/Number_15/task15.md)
+[Diagram](3_Hardware_Architecture/Diagram/export.md)\
+[Task_15](3_Hardware_Architecture/Number_15/task15.md)
 
 ### **Teachers**
 [Rurewa](https://gitflic.ru/project/rurewa/mfua)\
