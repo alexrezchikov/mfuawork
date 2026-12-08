@@ -19,8 +19,8 @@
 
 
 ### **Задания**
-[Diagram](3_Hardware_Architecture/Diagram/export.md)\
-[Task_15](3_Hardware_Architecture/Number_15/task15.md)
+[Diagram](/3_Hardware_Architecture/Diagram/export.md)\
+[Task_15](/3_Hardware_Architecture/Number_15/task15.md)
 
 ### **Teachers**
 [Rurewa](https://gitflic.ru/project/rurewa/mfua)\
@@ -32,7 +32,5 @@
 [BashScript](2_DB_OS/BashScripts/BashScript.md)\
 [AI_site](https://github.com/alexrezchikov/AI_site) / [src](https://github.com/alexrezchikov/AI_site/blob/main/index.html)\
 [Task_mermaid](2_DB_OS/Theory/Task_mermaid.md)
-
-#
 
 </div>
