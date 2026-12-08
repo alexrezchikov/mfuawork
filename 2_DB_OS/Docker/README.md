@@ -1,8 +1,5 @@
 # Docker images [link](https://github.com/rurewa/imfua/blob/main/content/Docker/ImageLibrary/README.md)
 
-- [Что такое Docker?](/content/Docker/Docs/ThatIsDocker.md)
-- [DockerHub](/content/Docker/Docs/DockerHub.md)
-
 1. [Веб-сервер Nginx](Nginx/README.md)
 1. [Welcome to Docker](WelcomeToDocker.md/README.md)
 1. [Apache](Apache/README.md)
