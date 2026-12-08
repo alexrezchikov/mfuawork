@@ -6,7 +6,7 @@
 1. [Веб-сервер Nginx](Nginx/README.md)
 1. [Welcome to Docker](WelcomeToDocker.md/README.md)
 1. [Apache](Apache/README.md)
-1. [Adminer (альтернатива phpMyAdmin)](2_DB_OS/Docker/Adminer/README.md)
+1. [Adminer (альтернатива phpMyAdmin)](Adminer/README.md)
 1. [Alt Linux в Docker](AltInDocker/README.md)
 1. [Статический сайт на Apache](Apache+StaticSite/README.md)
 1. [Metasploitable2 docker](Metasploitable2/README.md)
