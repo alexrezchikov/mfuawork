@@ -25,6 +25,8 @@ C = прямые параллельны\
 
 ![alt text](image-1.png)
 
+![alt text](asdf.png)
+[link](https://www.falstad.com/s.py?s=khpxm7)
 
 ## Задача 4
 
