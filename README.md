@@ -6,8 +6,8 @@
 Являюсь начинающим программистом.
 
 ![flowers](Other/flowers.gif)
-#
-## **Theory**
+##
+## **THEORY**
 ### [Git](2_DB_OS/Theory/Git.md)
 ### [Shell](2_DB_OS/Theory/Shell.md)
 ### [Bash](2_DB_OS/Theory/Bash.md)
@@ -16,15 +16,15 @@
 ### [Mermaid](2_DB_OS/Theory/Mermaid.md)
 ### [Markdown](2_DB_OS/Theory/Markdown.md)
 
-# **Tasks**
+## **TASKS**
 ### [Diagram](3_Hardware_Architecture/Diagram/export.md)
 ### [Task_15](3_Hardware_Architecture/Number_15/task15.md)
 
-# **Teachers**
+## **TEACHERS**
 ### [Rurewa](https://gitflic.ru/project/rurewa/mfua)
 ### [Mathros](https://gitflic.ru/project/mathros/mfua)
 
-# **Labs**
+## **LABS**
 ### [Docker](2_DB_OS/Docker/README.md)
 ### [Cosiness](https://github.com/alexrezchikov/Cosiness)
 ### [BashScript](2_DB_OS/BashScripts/BashScript.md)
