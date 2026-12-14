@@ -8,13 +8,13 @@
 ![flowers](Other/flowers.gif)
 #
 ## **Theory**
-## [Git](2_DB_OS/Theory/Git.md)
-## [Shell](2_DB_OS/Theory/Shell.md)
-## [Bash](2_DB_OS/Theory/Bash.md)
-## [Docker](2_DB_OS/Theory/docker.md)
-## [Edit text](2_DB_OS/Theory/Text.md)
-## [Mermaid](2_DB_OS/Theory/Mermaid.md)
-## [Markdown](2_DB_OS/Theory/Markdown.md)
+### [Git](2_DB_OS/Theory/Git.md)
+### [Shell](2_DB_OS/Theory/Shell.md)
+### [Bash](2_DB_OS/Theory/Bash.md)
+### [Docker](2_DB_OS/Theory/docker.md)
+### [Edit text](2_DB_OS/Theory/Text.md)
+### [Mermaid](2_DB_OS/Theory/Mermaid.md)
+### [Markdown](2_DB_OS/Theory/Markdown.md)
 
 # **Tasks**
 ## [Diagram](3_Hardware_Architecture/Diagram/export.md)
