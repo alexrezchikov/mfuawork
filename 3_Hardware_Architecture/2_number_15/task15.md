@@ -6,7 +6,7 @@
 
 ![alt text](image.png)
 
-![Таблица](3_Hardware_Architecture\excel\1.xlsx)
+[Таблица](3_Hardware_Architecture\excel\1.xlsx)
 
 ## №2
 
