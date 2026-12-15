@@ -19,8 +19,8 @@
 
 #
 # **TASKS**
-### [Diagram](3_Hardware_Architecture/Diagram/export.md)
-### [Task_15](3_Hardware_Architecture/Number_15/task15.md)
+### [1_Task_15](3_Hardware_Architecture/1_number_15/task15.md)
+### [2_Task_15](3_Hardware_Architecture/2_number_15/task15.md)
 
 #
 # **TEACHERS**
