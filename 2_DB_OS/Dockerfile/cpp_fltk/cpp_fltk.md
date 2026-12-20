@@ -98,6 +98,8 @@ docker run -it --rm \
   fltk-demo
 ```
 
+![alt text](image-1.png)
+
 ### 6. Войти в контейнер для исследования
 ```shell
 docker run -it --entrypoint bash fltk-demo
@@ -106,6 +108,8 @@ docker run -it --entrypoint bash fltk-demo
 ```shell
 exit
 ```
+
+![alt text](image.png)
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 

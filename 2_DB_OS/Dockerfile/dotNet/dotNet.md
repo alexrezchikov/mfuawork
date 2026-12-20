@@ -81,6 +81,9 @@ ENTRYPOINT ["dotnet", "MyApp.dll"]
 ```shell
 docker build -t myapp .
 ```
+
+![alt text](image.png)
+
 > Флаг `-t` задает имя образа
 
 ### 6. Запуск проекта
@@ -94,6 +97,8 @@ docker run -d -p 8081:80 --name myapp myapp
 - `myapp` — имя образа.
 
 После запуска откройте браузер по адресу [http://localhost:8081](http://localhost:8081) — вы должны увидеть сообщение **Hello from Docker! Привет из Docker!**
+
+![alt text](image-1.png)
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 

@@ -62,6 +62,8 @@ docker build -t cpp-hello .
 docker run --rm cpp-hello
 ```
 
+![alt text](image.png)
+
 ### 5. Войти в контейнер для исследования
 ```shell
 docker run -it --entrypoint sh cpp-hello
@@ -70,6 +72,8 @@ docker run -it --entrypoint sh cpp-hello
 ```shell
 exit
 ```
+
+![alt text](image-1.png)
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 
