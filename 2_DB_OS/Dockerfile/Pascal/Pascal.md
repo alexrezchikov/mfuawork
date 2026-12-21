@@ -53,6 +53,8 @@ docker build -t pascal-app .
 docker run --rm pascal-app
 ```
 
+![alt text](image.png)
+
 > Вы можете увидеть: `Hello from Pascal in Docker! 🐳`
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**

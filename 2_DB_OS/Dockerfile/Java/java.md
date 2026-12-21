@@ -105,12 +105,17 @@ public class MyApp {
 ```shell
 docker build -t my-java-app .
 ```
+
+![alt text](image.png)
+
 > Флаг `-t` задает имя образа
 
 Создание и запуск контейнера:
 ```shell
 docker run --rm my-java-app
 ```
+
+![alt text](image-1.png)
 
 Вы должны увидеть: `Hello, World! from Dockerized Java! 🐳`
 

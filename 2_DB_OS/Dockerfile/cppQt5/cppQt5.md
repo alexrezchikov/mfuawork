@@ -122,6 +122,8 @@ chmod +x run.sh
 ./run.sh
 ```
 
+![alt text](image.png)
+
 Создание и запуск контейнера для **macOS** (как в обычном Linux?)
 ```shell
 

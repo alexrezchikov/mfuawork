@@ -143,6 +143,9 @@ docker run -it --rm \
   -v /tmp/.X11-unix:/tmp/.X11-unix:rw \
   qt6-app
 ```
+
+![alt text](image.png)
+
 Если возникнет ошибка, то перед новой попыткой выполните (для linux):
 ```shell
 xhost +local:docker

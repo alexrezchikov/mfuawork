@@ -119,6 +119,8 @@ docker build -t my-ts-app .
 docker run -it --rm my-ts-app
 ```
 
+![alt text](image.png)
+
 > Вы можете увидеть: `Hello, Developer! Welcome to TypeScript in Docker! 🐳`
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**

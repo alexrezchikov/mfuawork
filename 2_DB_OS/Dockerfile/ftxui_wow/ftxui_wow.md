@@ -119,6 +119,9 @@ docker build -t ftxui-wow .
 ```shell
 docker run -it --rm ftxui-wow
 ```
+
+![alt text](image.png)
+
 чтобы закрыть приложение, выполните `Ctrl+C`
 
 ### 6. Войти в контейнер для исследования
@@ -129,6 +132,8 @@ docker run -it --entrypoint bash ftxui-wow
 ```shell
 exit
 ```
+
+![alt text](image-1.png)
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 

@@ -121,6 +121,9 @@ docker run -it --rm --entrypoint sh rust-app
 ```shell
 ./rust-app
 ```
+
+![alt text](image.png)
+
 выйти из контейнера
 ```shell
 exit

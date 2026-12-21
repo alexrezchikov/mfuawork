@@ -74,6 +74,8 @@ docker build -t ruby-app .
 docker run -it --rm ruby-app
 ```
 
+![alt text](image.png)
+
 > Вы можете увидеть - 🐱 Случайный факт о котах: A cat's tail can contain up to 20,000 hairs.
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**

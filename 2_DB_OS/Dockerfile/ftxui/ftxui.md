@@ -118,6 +118,8 @@ docker build -t ftxui-demo .
 docker run -it --rm ftxui-demo
 ```
 
+![alt text](image.png)
+
 ### 6. Войти в контейнер для исследования
 ```shell
 docker run -it --entrypoint bash ftxui-demo
@@ -126,6 +128,8 @@ docker run -it --entrypoint bash ftxui-demo
 ```shell
 exit
 ```
+
+![alt text](image-1.png)
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 
